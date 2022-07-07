@@ -11,3 +11,5 @@ Segue as informações essenciais do projeto:
 
 [QUANTITAS -  layout 07.pdf](https://github.com/sortega22/quantitas/files/9066493/QUANTITAS.-.layout.07.pdf)
 
+Link fontes: https://fonts.google.com/specimen/Roboto#standard-styles
+
